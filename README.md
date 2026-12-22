@@ -1,7 +1,5 @@
 # Cross Stitch
 
-Turn images into textured cross-stitch artwork in your browser.
+Turn a photo into a cross-stitch pattern with adjustable thread thickness and texture.
 
-- Adjust stitch size, thread thickness, and texture.
-- Remove a solid-color background and zoom in to inspect the stitches.
-- Export as PNG, JPEG, or WebP at up to 4× resolution.
+Open `index.html`, choose an image and set the stitch size. Export as PNG, JPEG or WebP at up to 4× resolution.
